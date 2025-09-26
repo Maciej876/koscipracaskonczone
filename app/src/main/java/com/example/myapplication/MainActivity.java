@@ -25,7 +25,7 @@ public class MainActivity extends AppCompatActivity {
 
     private int wartoscKosci[];
 
-    private int wynikWszystkichRzutow
+    private int wynikWszystkichRzutow;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -80,9 +80,8 @@ public class MainActivity extends AppCompatActivity {
                         textViewWynikSuma.setText("Wynik wszystkich rzutów");
                     }
                 }
-        )
+        );
         }
-    }
     private int wynikRzutu() {
         int wynikRzutu = 0;
         //obliczanie sumy wszystkich kosci -> w zadania było powtarzających
@@ -91,12 +90,11 @@ public class MainActivity extends AppCompatActivity {
         }
         return wynikRzutu;
     }
-    private void losujKosci(){
+    private void losujKosci() {
         wartoscKosci = new int[5];
         Random random = new Random();
         for (int i = 0; i < wartoscKosci.length; i++) {
-            wartoscKosci[i] = random.nextInt(6)+1;
+            wartoscKosci[i] = random.nextInt(6) + 1;
         }
-
     }
 }
